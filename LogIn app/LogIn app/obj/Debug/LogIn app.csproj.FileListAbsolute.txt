@@ -1,0 +1,11 @@
+D:\Courses\ITI BIM\Windows application projects\LogIn app\LogIn app\obj\Debug\LogIn app.csproj.AssemblyReference.cache
+D:\Courses\ITI BIM\Windows application projects\LogIn app\LogIn app\obj\Debug\LogIn_app.Log.resources
+D:\Courses\ITI BIM\Windows application projects\LogIn app\LogIn app\obj\Debug\LogIn_app.Logged.resources
+D:\Courses\ITI BIM\Windows application projects\LogIn app\LogIn app\obj\Debug\LogIn_app.Properties.Resources.resources
+D:\Courses\ITI BIM\Windows application projects\LogIn app\LogIn app\obj\Debug\LogIn app.csproj.GenerateResource.cache
+D:\Courses\ITI BIM\Windows application projects\LogIn app\LogIn app\obj\Debug\LogIn app.csproj.CoreCompileInputs.cache
+D:\Courses\ITI BIM\Windows application projects\LogIn app\LogIn app\bin\Debug\LogIn app.exe.config
+D:\Courses\ITI BIM\Windows application projects\LogIn app\LogIn app\bin\Debug\LogIn app.exe
+D:\Courses\ITI BIM\Windows application projects\LogIn app\LogIn app\bin\Debug\LogIn app.pdb
+D:\Courses\ITI BIM\Windows application projects\LogIn app\LogIn app\obj\Debug\LogIn app.exe
+D:\Courses\ITI BIM\Windows application projects\LogIn app\LogIn app\obj\Debug\LogIn app.pdb
